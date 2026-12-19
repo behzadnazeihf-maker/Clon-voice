@@ -1,0 +1,6 @@
+# Optional XTTS engine. Install in a SEPARATE virtualenv (its transformers pin conflicts with chatterbox).
+coqui-tts
+huggingface_hub
+faster-whisper
+soundfile
+numpy

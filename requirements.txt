@@ -1,0 +1,8 @@
+# Default Persian engine (Chatterbox-Persian, MIT) + ASR verification
+chatterbox-tts
+transformers==4.46.3
+safetensors
+huggingface_hub
+faster-whisper
+soundfile
+numpy
